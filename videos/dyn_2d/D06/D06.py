@@ -98,7 +98,7 @@ idea = Scene("idea", "הרעיון", [
 ], stage='<div class="d2-stack"><div id="i-call" class="h">' + wc.code("i-code", CALL, size=36) + '</div></div>',
    panel=st.card("i-c1", "plain", "מערך חדש <b>וגם</b> אורך: שני ערכים")
          + st.card("i-c2", "ex", f"{cc('&r')}: {cc('int **')} · {cc('&c')}: {cc('int *')}")
-         + st.card("i-r", "rule", f"🔑 מחזירים {cc('T')} דרך פרמטר {cc('T *p')}, וכותבים {cc('*p = ...')}")
+         + st.card("i-r", "rule", f"🔑 מחזירים {cc('T')} דרך פרמטר {cc('T *p')}<br>וכותבים {cc('*p = ...')}")
          + st.card("i-c3", "ex", f"מטריצה {cc('int **')} → פרמטר {cc('int ***out')}"))
 
 walk = Scene("walk", "צעד אחר צעד", [
@@ -118,9 +118,9 @@ walk = Scene("walk", "צעד אחר צעד", [
     P(f"כשהפונקציה חוזרת, {cc('res')} ו-{cc('len')} נעלמים. אבל {cc('r')} ו-{cc('c')} כבר מחזיקים את התוצאה.",
       say=f"כשהפונקציה חוזרת, {RES} ו{LEN} נעלמים. אבל {RR} ו{CC} של הקורא כבר מחזיקים את התוצאה.",
       do=hide("w-code-h11", "w-res-p", "w-len-p"), hold=0.4),
-], stage='<div class="d2-row">' + wc.code("w-code", BIG, size=19)
-         + d2.byref("w", [("r", ["?", "->"]), ("c", ["?", "0", "1", "2", "3"])], [("res", "r"), ("len", "c")], "big",
-                    array=OUT, arr_from="r", maxw=560, hidden=True) + '</div>')
+], panel=wc.code("w-code", BIG, size=19).replace('class="code ', 'class="code h ', 1),
+   stage='<div class="d2-stack">' + d2.byref("w", [("r", ["?", "->"]), ("c", ["?", "0", "1", "2", "3"])], [("res", "r"), ("len", "c")], "big",
+                    array=OUT, arr_from="r", maxw=1000, hidden=True) + '</div>')
 
 parens = Scene("parens", "הסוגריים", [
     P("שתי טעויות סוגריים חוזרות בכל מבחן. הראשונה בשורת הספירה.", do=show("p-1")),
@@ -186,7 +186,7 @@ recap = Scene("recap", "סיכום", [
     P("ובמטריצה, להזיז שורה שלמה זה רק להזיז מצביע. נתראה בשלב הבא.", do=show("r-4"), hold=0.6),
 ], stage='<div class="d2-stack">' + wc.code("r-code", CALL, size=36) + '</div>',
    panel=st.card("r-1", "rule", f"🔑 {cc('&x')} בקריאה, {cc('*p = ...')} בפונקציה")
-         + st.card("r-2", "rule", f"🔑 מערך: {cc('int **out')} · מטריצה: {cc('int ***out')}")
+         + st.card("r-2", "rule", f"🔑 מערך: {cc('int **out')}<br>מטריצה: {cc('int ***out')}")
          + st.card("r-3", "trap", f"⚠️ {cc('(*len)++')} · {cc('(*res)[k]')}")
          + st.card("r-4", "rule", "🔑 החלפת שורות = החלפת מצביעים"))
 

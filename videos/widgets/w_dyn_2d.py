@@ -245,7 +245,8 @@ def byref(pfx, caller, callee, fname, array=None, arr_from=None, maxw=1000, hidd
                          + f'<text x="{x + cw / 2}" y="{ay + h + 32}" class="d2-ix">{j}</text>')
         cells.append(f'<rect x="{ax}" y="{ay}" width="{len(array) * cw}" height="{h}" rx="6" class="d2-outline"/>')
         sx, sy = pos[arr_from]
-        cells.append(f'<path d="M{sx + BW / 2},{sy + BH / 2 + 8} C{sx + BW / 2},{ay - 10} {ax - 60},{ay + h / 2} {ax - 5},{ay + h / 2}" '
+        ex = ax + len(array) * cw                  # leave the box to the right and enter the array from its right end
+        cells.append(f'<path d="M{sx + BW / 2 + 8},{sy + BH / 2} C{ex + 90},{sy + BH / 2} {ex + 90},{ay + h / 2} {ex + 5},{ay + h / 2}" '
                      f'class="d2-arrow" marker-end="url(#{pfx}-ah)"/>')
         o.append(f'<g id="{pfx}-arr" class="h">{"".join(cells)}</g>')
         for j in range(len(array)):

@@ -90,7 +90,7 @@ order = Scene("order", "הסדר הנכון", [
       say=f"רק עכשיו, כשאף שורה כבר לא צריכה אותו, משחררים את מערך המצביעים: {FM} של {MM}.",
       do=hide("o-code-h4", "o-code-h5") + show("o-code-h6", "o-m-xo")),
     P("ספרנו: ארבעה שחרורים בלולאה ועוד אחד בסוף. חמישה, כמו מספר ההקצאות.", do=show("o-c1"), hold=0.4),
-], stage='<div class="d2-stack">' + wc.code("o-code", FREEM, size=26) + d2.matrix("o-m", H, name="m", maxw=760) + '</div>',
+], stage='<div class="d2-row">' + wc.code("o-code", FREEM, size=22) + d2.matrix("o-m", H, name="m", maxw=500) + '</div>',
    panel=st.card("o-c1", "rule", "🔑 קודם השורות, ורק בסוף המערך החיצוני"))
 
 wrong = Scene("wrong", "הסדר ההפוך", [

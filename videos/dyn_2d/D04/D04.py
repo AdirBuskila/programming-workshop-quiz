@@ -121,9 +121,9 @@ copy = Scene("copy", "ההעתקה", [
       do=hide("c-code-h8", "c-code-h10", "c1-hr1") + show("c-code-h12", "c-r"), hold=0.3),
     P(f"ואת המקור הסטטי לא משחררים עם {cc('free')}. הוא לא הוקצה דינמית.",
       say="ואת המקור הסטטי לא משחררים עם פְרִי. הוא לא הוקצה דינמית.", do=hide("c-code-h12") + show("c-t"), hold=0.4),
-], stage='<div class="d2-row">' + wc.code("c-code", TODYN, size=22)
-         + '<div class="d2-stack">' + d2.block("c1", S, name="S", maxw=420)
-         + d2.matrix("c2", S, name="B", build=True, vals_hidden=True, maxw=420) + '</div></div>',
+], stage='<div class="d2-row">' + wc.code("c-code", TODYN, size=18)
+         + '<div class="d2-stack">' + d2.block("c1", S, name="S", maxw=380)
+         + d2.matrix("c2", S, name="B", build=True, vals_hidden=True, maxw=380) + '</div></div>',
    panel=st.card("c-r", "rule", f"🔑 מקצים חדש, ואז {cc('B[i][j] = A[i][j]')} בלולאה כפולה")
          + st.card("c-t", "trap", f"⚠️ אין {cc('free')} למטריצה הסטטית"))
 
@@ -162,9 +162,9 @@ exam2 = Scene("exam2", "הקוד לכל שורה", [
       do=hide("p-code-h9", "p-code-h12") + show("p-code-h13", "p-code-h14")),
     P("ועוד דבר: בדקנו אי-זוגיות עם שונה מאפס, ולא עם שווה אחת. אצל מספר שלילי אי-זוגי, השארית היא מינוס אחת.",
       do=hide("p-code-h13", "p-code-h14") + show("p-code-h11", "p-t"), hold=0.4),
-], stage='<div class="d2-row">' + wc.code("p-code", ROWC, size=21)
-         + '<div class="d2-stack">' + d2.matrix("p-m", BROWS, name="B", build=True, maxw=560)
-         + '<div class="h" id="p-s">' + d2.arr("p-sa", [2, 4, 6], name="S", maxw=380) + '</div></div></div>',
+], stage='<div class="d2-row">' + wc.code("p-code", ROWC, size=17)
+         + '<div class="d2-stack">' + d2.matrix("p-m", BROWS, name="B", build=True, maxw=420)
+         + '<div class="h" id="p-s">' + d2.arr("p-sa", [2, 4, 6], name="S", maxw=300) + '</div></div></div>',
    panel=st.card("p-t", "trap", f"⚠️ אי-זוגי: {cc('x % 2 != 0')}, לא {cc('x % 2 == 1')} (שליליים)"))
 
 recap = Scene("recap", "סיכום", [

@@ -114,9 +114,9 @@ q1a = Scene("q1a", "שאלה 1: חיבור משוננים", [
       do=hide("a1-hr0", "b1-hr0") + show("a1-hr1", "b1-hr1", "a1-hr2", "b1-hr2", "k-c3")),
     P("והתוצאה: שלושים ושלוש וחמישים ושתיים בשורה אפס, וכן הלאה.",
       do=hide("a1-hr1", "b1-hr1", "a1-hr2", "b1-hr2", "a1", "b1") + show("c1"), hold=0.3),
-], stage='<div class="d2-stack"><div class="swap" style="--swap-h:640px"><div><div class="d2-stack">'
-         + d2.matrix("a1", A, name="A", hidden=True, maxw=820, gap=90)
-         + d2.matrix("b1", B, name="B", hidden=True, maxw=640, gap=90) + '</div></div>'
+], stage='<div class="d2-stack"><div class="swap" style="--swap-h:420px"><div><div class="d2-row">'
+         + d2.matrix("a1", A, name="A", hidden=True, maxw=470, gap=90)
+         + d2.matrix("b1", B, name="B", hidden=True, maxw=470, gap=90) + '</div></div>'
          + f'<div>{d2.matrix("c1", C, name="C", hidden=True, maxw=700, gap=90)}</div></div></div>',
    panel=f'<div class="qstem"><span class="qid">{Q1["id"]}</span>{cc("C[i][j] = A[i][j] + B[i][j]")}, '
          f'והגדלים ב-{cc("SC")} by reference.</div>'
@@ -138,7 +138,7 @@ q1b = Scene("q1b", "שאלה 1: הקוד", [
       do=hide("s-code-h10", "s-code-h11") + show("s-code-h13")),
     P("ושימו לב: את אֵי ואת בִּי לא משחררים. השאלה לא ביקשה, והם שייכים לקורא.", hold=0.4),
 ], stage='<div class="d2-stack">' + wc.code("s-code", SUMC, size=22) + '</div>',
-   panel=st.card("s-t1", "rule", f"🔑 {cc('*SC = calloc(...)')} · {cc('(*SC)[i] = ...')}")
+   panel=st.card("s-t1", "rule", f"🔑 {cc('*SC = calloc(...)')}<br>{cc('(*SC)[i] = ...')}")
          + st.card("s-t2", "trap", f"⚠️ אורך {cc('SA[i]')} או מקסימום: קריאה מחוץ לשורה"))
 
 q2a = Scene("q2a", "שאלה 2: חברים עקיפים", [

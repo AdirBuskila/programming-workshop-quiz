@@ -130,9 +130,9 @@ upper = Scene("upper", "אינדקס מקור ויעד", [
       do=hide("u-g-hc2_2") + show("u-g-hc2_3", "u-m-hc2_1"), hold=0.3),
     P("מי שכותב גֵ'יי בלי ההזזה, כותב מחוץ לשורה הקצרה. לכן לפני כל קוד: כותבים אורך שורה ונוסחת אינדקס.",
       do=hide("u-code-h3") + show("u-t"), hold=0.4),
-], stage='<div class="d2-row"><div class="d2-stack">' + d2.grid("u-g", A4, hidden=True, maxw=380)
+], stage='<div class="d2-row"><div class="d2-stack">' + d2.grid("u-g", A4, hidden=True, maxw=340)
          + '<div id="u-codew">' + wc.code("u-code", UPC, size=20).replace('class="code ', 'class="code h ', 1) + '</div></div>'
-         + d2.matrix("u-m", UP, name="up", hidden=True, maxw=560) + '</div>',
+         + d2.matrix("u-m", UP, name="up", hidden=True, maxw=470) + '</div>',
    panel=st.card("u-c1", "rule", "🔑 משולש עליון עם האלכסון: שורה $i$ באורך $n-i$")
          + st.card("u-c2", "ex", f"{cc('A[i][j]')} → {cc('up[i][j - i]')}")
          + st.card("u-t", "trap", f"⚠️ {cc('up[i][j]')}: חריגה מהשורה"))
@@ -169,8 +169,8 @@ exam2 = Scene("exam2", "הקוד", [
     P("והערה מהפתרון: אצל מספרים שליליים השארית יוצאת מינוס אחת. אם יש שליליים, בודקים זוגיות בצורה שלא תלויה בסימן.",
       do=hide("c2-h6") + show("x-t3"), hold=0.4),
 ], stage='<div class="d2-row"><div class="d2-stack">'
-         + wc.code("c1", CNT, size=21) + wc.code("c2", FILL, size=21).replace('class="code ', 'class="code h ', 1)
-         + '</div>' + d2.matrix("m", runs, name="B", build=True, maxw=480) + '</div>',
+         + wc.code("c1", CNT, size=18) + wc.code("c2", FILL, size=18).replace('class="code ', 'class="code h ', 1)
+         + '</div>' + d2.matrix("m", runs, name="B", build=True, maxw=400) + '</div>',
    panel=st.card("x-t1", "trap", f"⚠️ {cc('(*S)[0] = 1')}: לרצף הראשון יש כבר איבר")
          + st.card("x-t2", "trap", f"⚠️ משווים {cc('% 2')}, לא את הערכים")
          + st.card("x-t3", "plain", f"שליליים: {cc('-3 % 2')} הוא {cc('-1')}"))
@@ -183,7 +183,7 @@ recap = Scene("recap", "סיכום", [
       do=show("r-3"), hold=0.6),
 ], stage='<div class="d2-stack">' + d2.matrix("r-m", LOW, name="low") + '</div>',
    panel=st.card("r-1", "rule", "🔑 שורה = הקצאה באורך משלה")
-         + st.card("r-2", "rule", f"🔑 תחתון: $i+1$ · עליון: $n-i$, {cc('up[i][j - i]')}")
+         + st.card("r-2", "rule", f"🔑 תחתון: {cc('i + 1')} · עליון: {cc('n - i')}")
          + st.card("r-3", "rule", "🔑 סופרים → מערך גדלים → מקצים"))
 
 VIDEO = Video("D05", "dyn_2d", "מערך משונן: משולשים", [title, idea, lower, upper, exam1, exam2, recap],

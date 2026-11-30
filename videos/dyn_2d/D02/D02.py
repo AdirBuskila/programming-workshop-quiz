@@ -156,10 +156,10 @@ exam = Scene("exam", "שאלה בסגנון מבחן", [
     P("והמלכודת: מי שכותב מאלוק בשורות, מקבל אחת על האלכסון, וזבל בכל שאר התאים.",
       do=hide("e-m1") + show("e-m2", "e-t")),
     P("התוצאה כבר לא מטריצת יחידה. עם מאלוק חייבים לאפס בעצמכם, ועם קאלוק זה מגיע מוכן.", hold=0.4),
-], stage='<div class="d2-stack">' + wc.code("e-code", IDENT, size=24)
-         + '<div class="swap" style="--swap-h:330px">'
-         + f'<div id="e-m1">{d2.matrix("em", [[0] * N for _ in range(N)], name="e", build=True, alt={(i, i): 1 for i in range(N)}, maxw=620)}</div>'
-         + f'<div id="e-m2" class="h">{d2.matrix("eg", [[1 if i == j else "?" for j in range(N)] for i in range(N)], name="e", maxw=620)}</div>'
+], stage='<div class="d2-row">' + wc.code("e-code", IDENT, size=20)
+         + '<div class="swap" style="--swap-h:340px;width:400px">'
+         + f'<div id="e-m1">{d2.matrix("em", [[0] * N for _ in range(N)], name="e", build=True, alt={(i, i): 1 for i in range(N)}, maxw=390)}</div>'
+         + f'<div id="e-m2" class="h">{d2.matrix("eg", [[1 if i == j else "?" for j in range(N)] for i in range(N)], name="e", maxw=390)}</div>'
          + '</div></div>',
    panel='<div class="qstem"><span class="qid">בסגנון מבחן</span>כתבו פונקציה שמחזירה מטריצת יחידה דינמית '
          f'בגודל {cc("n × n")}: 1 על האלכסון, 0 בשאר.</div>'

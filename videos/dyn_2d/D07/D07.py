@@ -114,11 +114,10 @@ fill = Scene("fill", "מילוי שורה", [
       do=hide("f-code-h13") + show("f-m-row1", "f-m-row2"), hold=0.3),
     P("ואם קבוצה יוצאת ריקה? לא קוראים לריאלוק עם אפס, זה תלוי במימוש. משחררים, ומשאירים את האפס והמצביע הריק.",
       do=show("f-code-h11", "f-c2"), hold=0.4),
-], stage='<div class="d2-row">' + wc.code("f-code", TENS, size=17).replace('class="code ', 'class="code h ', 1)
-         + '<div class="d2-stack">' + d2.arr("f-a", A, name="A", maxw=520, hidden=True)
-         + d2.arr("f-t", BUCK[0] + [None] * 3, name="tmp", vals_hidden=True, maxw=520, hidden=True)
-         + d2.matrix("f-m", BUCK, name="B", structs=True, build=True, maxw=520) + '</div></div>',
-   panel=st.card("f-c1", "rule", f"🔑 {cc('realloc(tmp, k * sizeof(int))')}: הגודל בבתים")
+], stage='<div class="d2-stack">' + d2.arr("f-a", A, name="A", maxw=600, hidden=True)
+         + d2.arr("f-t", BUCK[0] + [None] * 3, name="tmp", vals_hidden=True, maxw=600, hidden=True)
+         + d2.matrix("f-m", BUCK, name="B", structs=True, build=True, maxw=560) + '</div>',
+   panel=wc.code("f-code", TENS, size=16).replace('class="code ', 'class="code h ', 1) + st.card("f-c1", "rule", f"🔑 {cc('realloc(tmp, k * sizeof(int))')}: הגודל בבתים")
          + st.card("f-c2", "trap", f"⚠️ {cc('k == 0')}: {cc('free(tmp)')}, בלי {cc('realloc')} לאפס"))
 
 opts = [(k, md(OPTS[k])) for k in "abcde"]
