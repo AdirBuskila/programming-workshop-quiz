@@ -1,0 +1,33 @@
+/* linked-list widgets (w_linked_lists.py). Every class is prefixed ll-. Code text: Consolas only */
+svg.ll-svg{overflow:visible;flex:none}
+svg.ll-svg .ll-node{fill:var(--card);stroke:#c9cdf0;stroke-width:3}
+svg.ll-svg .ll-cell{fill:var(--card);stroke:#fbbf24;stroke-width:3}
+svg.ll-svg .ll-sep{stroke:#c9cdf0;stroke-width:3}
+svg.ll-svg .ll-val{font-family:Consolas,monospace;font-size:40px;font-weight:700;fill:var(--ink);text-anchor:middle}
+svg.ll-svg .ll-fld{font-family:Consolas,monospace;font-size:22px;fill:var(--muted);text-anchor:middle}
+svg.ll-svg .ll-name{font-family:Consolas,monospace;font-size:28px;font-weight:700;fill:#fbbf24;text-anchor:middle}
+svg.ll-svg .ll-dot{fill:#c9cdf0}
+svg.ll-svg .ll-arrow{stroke:#c9cdf0;stroke-width:3;fill:none}
+svg.ll-svg .ll-nulltxt{font-family:Consolas,monospace;font-size:28px;fill:var(--bad);text-anchor:middle;font-weight:700}
+svg.ll-svg .ll-ad{font-family:Consolas,monospace;font-size:24px;fill:#38bdf8;text-anchor:middle}
+svg.ll-svg .ll-adn{font-family:Consolas,monospace;font-size:19px;fill:#38bdf8;text-anchor:middle}
+svg.ll-svg .ll-ring{fill:none;stroke:var(--brand);stroke-width:6}
+svg.ll-svg .ll-ring2{fill:rgba(45,212,191,.22);stroke:var(--brand);stroke-width:4}
+svg.ll-svg .ll-mk{font-family:Consolas,monospace;font-size:34px;font-weight:700;fill:#fbbf24;text-anchor:middle}
+svg.ll-svg .ll-mkarrow{stroke:#fbbf24;stroke-width:4;fill:none}
+
+/* stage layout helpers */
+.ll-stack{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%}
+.ll-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:28px;width:100%}
+
+/* console + variable */
+.ll-con{display:flex;align-items:center;gap:18px;direction:rtl;background:#05060e;border:1px solid var(--line);
+  border-radius:12px;padding:8px 22px;min-width:420px}
+.ll-conl{font-size:26px;color:var(--muted)}
+.ll-cono{font-family:Consolas,monospace;font-size:38px;direction:ltr;unicode-bidi:isolate;color:var(--ok);min-height:48px}
+.ll-var{display:flex;align-items:center;gap:14px;direction:ltr;font-family:Consolas,monospace;font-size:40px;
+  background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:6px 22px}
+.ll-vn{color:#fbbf24;font-weight:700}
+.ll-eq{color:var(--muted)}
+.ll-vv{position:relative;display:inline-block;min-width:130px;height:52px}
+.ll-vv>b{position:absolute;left:0;top:0;line-height:52px;color:var(--ink)}

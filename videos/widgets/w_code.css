@@ -1,0 +1,12 @@
+/* C code (w_code.py), shared by every course of the app. Code font: Consolas only (Windows runners) */
+code{font-family:Consolas,monospace;direction:ltr;unicode-bidi:isolate}
+.code{display:flex;flex-direction:column;font-family:Consolas,monospace;font-size:30px;line-height:1.36;direction:ltr;
+  text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 22px}
+.code-ln{position:relative;display:block;white-space:pre}
+.code-t{position:relative}
+.code-hi{position:absolute;top:0;bottom:0;left:-12px;right:-12px;border-radius:8px;background:rgba(45,212,191,.20);
+  box-shadow:0 0 0 3px var(--brand) inset}
+.code-k{color:#38bdf8}
+.code-s{color:#fbbf24}
+.code-n{color:#f0abfc}
+.code-c{color:var(--muted)}
