@@ -1,0 +1,37 @@
+/* dynamic 2-D array widgets (w_dyn_2d.py). Every class is prefixed d2-. Code text: Consolas only */
+svg.d2-svg{overflow:visible;flex:none}
+svg.d2-svg .d2-var{fill:var(--card);stroke:#fbbf24;stroke-width:3}
+svg.d2-svg .d2-ptr{fill:var(--card);stroke:#c9cdf0;stroke-width:2}
+svg.d2-svg .d2-cellbox{fill:var(--card);stroke:#c9cdf0;stroke-width:2}
+svg.d2-svg .d2-outline{fill:none;stroke:#c9cdf0;stroke-width:4}
+svg.d2-svg .d2-rowbar{stroke:#fbbf24;stroke-width:5}
+svg.d2-svg .d2-val{font-family:Consolas,monospace;font-size:34px;font-weight:700;fill:var(--ink);text-anchor:middle}
+svg.d2-svg .d2-new{fill:var(--brand)}
+svg.d2-svg .d2-garb{font-family:Consolas,monospace;font-size:34px;font-weight:700;fill:var(--bad);text-anchor:middle}
+svg.d2-svg .d2-null{font-family:Consolas,monospace;font-size:26px;font-weight:700;fill:var(--bad);text-anchor:middle}
+svg.d2-svg .d2-name{font-family:Consolas,monospace;font-size:34px;font-weight:700;fill:#fbbf24}
+svg.d2-svg .d2-type{font-family:Consolas,monospace;font-size:28px;fill:#38bdf8}
+svg.d2-svg .d2-idx{font-family:Consolas,monospace;font-size:26px;fill:var(--muted)}
+svg.d2-svg .d2-ix{font-family:Consolas,monospace;font-size:22px;fill:var(--muted);text-anchor:middle}
+svg.d2-svg .d2-fld{font-family:Consolas,monospace;font-size:24px;fill:var(--muted);text-anchor:middle}
+svg.d2-svg .d2-fld2{font-family:Consolas,monospace;font-size:28px;font-weight:700;fill:#fbbf24;text-anchor:middle}
+svg.d2-svg .d2-ad{font-family:Consolas,monospace;font-size:20px;fill:#38bdf8}
+svg.d2-svg .d2-dot{fill:#c9cdf0}
+svg.d2-svg .d2-arrow{stroke:#c9cdf0;stroke-width:3;fill:none}
+svg.d2-svg .d2-arrow2{stroke:#fbbf24;stroke-width:3.5;fill:none}
+svg.d2-svg .d2-ring{fill:none;stroke:var(--brand);stroke-width:6}
+svg.d2-svg .d2-ring2{fill:rgba(45,212,191,.22);stroke:var(--brand);stroke-width:4}
+svg.d2-svg .d2-ringbad{fill:none;stroke:var(--bad);stroke-width:6;stroke-dasharray:14 8}
+svg.d2-svg .d2-freed{fill:rgba(10,12,24,.72)}
+svg.d2-svg .d2-cross{stroke:var(--bad);stroke-width:4;fill:none}
+svg.d2-svg .d2-frame{fill:rgba(255,255,255,.03);stroke:var(--line);stroke-width:2}
+svg.d2-svg .d2-ftitle{font-family:Consolas,monospace;font-size:28px;font-weight:700;fill:var(--muted)}
+
+/* stage layout helpers */
+.d2-stack{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%}
+.d2-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:28px;width:100%}
+.d2-calc{font-family:Consolas,monospace;font-size:34px;direction:ltr;unicode-bidi:isolate;background:var(--card2);
+  border:1px solid var(--line);border-radius:12px;padding:8px 22px;color:var(--ink)}
+.d2-calc b{color:var(--brand)}
+svg.d2-svg .d2-gval{font-family:Consolas,monospace;font-size:28px;fill:var(--ink);text-anchor:middle}
+svg.d2-svg .d2-lbl{font-family:Consolas,monospace;font-size:26px;fill:#38bdf8}
