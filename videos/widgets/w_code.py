@@ -24,7 +24,8 @@ _TOK = re.compile(r"(/\*.*?\*/|//[^\n]*)|(\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*'
 
 
 def esc(s):
-    return _html.escape(s, quote=False)
+    # '*' as &#42;: a C comment "/* .. */" left as raw text trips hyperframes' visible_markup_comment lint (it renders the same)
+    return _html.escape(s, quote=False).replace("*", "&#42;")
 
 
 def _colour(line):
