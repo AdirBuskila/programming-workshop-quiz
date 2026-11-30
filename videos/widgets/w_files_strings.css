@@ -1,0 +1,55 @@
+/* files and strings widgets (w_files_strings.py). Every class is prefixed fs-. Code text: Consolas only */
+.fs-cells{--fs-w:66px;display:flex;align-items:flex-start;gap:6px;direction:ltr;flex:none}
+.fs-lab{font-family:Consolas,monospace;font-size:30px;font-weight:700;color:#fbbf24;align-self:center;margin-right:14px;margin-bottom:30px}
+.fs-cell{position:relative;width:var(--fs-w);height:calc(var(--fs-w) * 1.12);border:2px solid #c9cdf0;border-radius:10px;
+  background:var(--card);display:flex;align-items:center;justify-content:center;margin-bottom:34px}
+.fs-tk{position:relative;font-family:Consolas,monospace;font-weight:700;font-size:calc(var(--fs-w) * .52);color:var(--ink)}
+.fs-esc .fs-tk{color:#f0abfc}
+.fs-eof{border-style:dashed;border-color:var(--muted);background:none}
+.fs-eof .fs-tk{font-size:calc(var(--fs-w) * .30);color:var(--bad)}
+.fs-ix{position:absolute;bottom:-32px;left:0;right:0;text-align:center;font-family:Consolas,monospace;font-size:20px;color:var(--muted)}
+.fs-dim{position:absolute;top:0;left:0;right:0;bottom:0;border-radius:8px;background:rgba(10,12,24,.62)}
+.fs-ring{position:absolute;top:-7px;left:-7px;right:-7px;bottom:-7px;border-radius:13px;border:5px solid var(--brand);
+  box-shadow:0 0 18px rgba(45,212,191,.55)}
+.fs-cur{position:absolute;left:-17px;bottom:-40px;font-style:normal;font-size:28px;color:#fbbf24;line-height:1}
+
+.fs-file{display:flex;flex-direction:column;font-family:Consolas,monospace;font-size:34px;line-height:1.4;direction:ltr;
+  text-align:left;background:#05060e;border:1px solid var(--line);border-radius:14px;padding:10px 22px;flex:none}
+.fs-fname{font-family:"Segoe UI",sans-serif;font-size:24px;color:var(--muted);direction:ltr;margin-bottom:4px}
+.fs-line{position:relative;display:flex;align-items:center;gap:18px;white-space:pre}
+.fs-lt{position:relative}
+.fs-nl{color:#f0abfc;opacity:.55;font-size:.7em;margin-left:4px}
+.fs-lhi{position:absolute;top:0;bottom:0;left:-12px;right:-12px;border-radius:8px;background:rgba(45,212,191,.18);
+  box-shadow:0 0 0 3px var(--brand) inset}
+.fs-mark{position:relative;font-family:"Segoe UI","Segoe UI Emoji",sans-serif;font-size:.8em;color:var(--brand);margin-left:auto;padding-left:16px}
+
+.fs-recs{display:flex;flex-direction:column;gap:6px;font-family:Consolas,monospace;font-size:30px;direction:ltr;flex:none}
+.fs-rec{position:relative;display:flex;align-items:center;gap:10px;background:var(--card);border:2px solid #c9cdf0;
+  border-radius:10px;padding:4px 10px}
+.fs-rec.fs-head{background:none;border-color:transparent;color:var(--muted);font-size:.8em;padding-bottom:0}
+.fs-rec.fs-end{background:none;border:2px dashed var(--muted)}
+.fs-endt{font-family:"Segoe UI",sans-serif;font-size:.8em;color:var(--bad);margin-left:auto;margin-right:auto}
+.fs-f{min-width:5.4em;text-align:center;position:relative}
+.fs-off{min-width:2.4em;text-align:right;color:#38bdf8;font-size:.8em;position:relative}
+.fs-v{position:relative;width:1.2em;height:1.2em}
+.fs-v b{position:absolute;left:0;top:-.1em;font-family:"Segoe UI","Segoe UI Emoji",sans-serif}
+.fs-ok{color:var(--ok)}
+.fs-no{color:var(--bad)}
+.fs-rring{position:absolute;top:-7px;left:-7px;right:-7px;bottom:-7px;border-radius:13px;border:5px solid var(--brand);
+  box-shadow:0 0 18px rgba(45,212,191,.5)}
+.fs-rcur{position:absolute;left:-46px;top:50%;margin-top:-.6em;font-style:normal;color:#fbbf24;font-size:32px}
+
+.fs-stack{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%}
+.fs-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:28px;width:100%}
+
+.fs-con{display:flex;align-items:flex-start;gap:18px;direction:rtl;background:#05060e;border:1px solid var(--line);
+  border-radius:12px;padding:8px 22px;flex:none}
+.fs-conl{font-size:26px;color:var(--muted);padding-top:6px}
+.fs-conrows{display:flex;flex-direction:column;direction:ltr}
+.fs-cono{font-family:Consolas,monospace;font-size:36px;line-height:1.3;color:var(--ok);min-height:46px;white-space:pre}
+.fs-var{display:flex;align-items:center;gap:14px;direction:ltr;font-family:Consolas,monospace;font-size:38px;
+  background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:6px 22px;flex:none}
+.fs-vn{color:#fbbf24;font-weight:700}
+.fs-eq{color:var(--muted)}
+.fs-vv{position:relative;display:inline-block;height:50px}
+.fs-vv>b{position:absolute;left:0;top:0;line-height:50px;color:var(--ink);white-space:pre}

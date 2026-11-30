@@ -1,0 +1,47 @@
+/* c_traps widgets (w_c_traps.py). Every class is prefixed ct-. Code text: Consolas only */
+.ct-stack{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%}
+.ct-row{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:28px;width:100%}
+
+/* memory cells */
+.ct-cells{display:flex;gap:10px;font-family:Consolas,monospace;font-size:38px;direction:ltr}
+.ct-cell{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px}
+.ct-box{position:relative;display:block;width:96px;height:82px;border:3px solid #c9cdf0;border-radius:12px;background:var(--card)}
+.ct-val{position:absolute;left:0;right:0;top:0;line-height:82px;text-align:center;color:var(--ink);font-weight:700;white-space:pre}
+.ct-cells.sm{gap:8px}
+.ct-cells.sm .ct-box{width:74px;height:70px}
+.ct-cells.sm .ct-val{line-height:70px}
+.ct-cells.sm .ct-ring{height:84px}
+.ct-cells.sm .ct-grey{height:76px}
+.ct-code{font-size:26px;color:#38bdf8;min-height:32px}
+.ct-idx{font-size:22px;color:var(--muted)}
+.ct-ring{position:absolute;left:-7px;right:-7px;top:-7px;height:96px;border-radius:16px;border:5px solid var(--brand);
+  box-shadow:0 0 18px rgba(45,212,191,.5)}
+.ct-grey{position:absolute;left:0;right:0;top:0;height:88px;border-radius:12px;background:rgba(10,12,24,.66);z-index:2}
+
+/* console + variable */
+.ct-con{display:flex;align-items:center;gap:18px;direction:rtl;background:#05060e;border:1px solid var(--line);
+  border-radius:12px;padding:8px 22px;min-width:420px}
+.ct-conl{font-size:26px;color:var(--muted)}
+.ct-cono{font-family:Consolas,monospace;font-size:38px;direction:ltr;unicode-bidi:isolate;color:var(--ok);min-height:48px;white-space:pre}
+.ct-var{display:flex;align-items:center;gap:14px;direction:ltr;font-family:Consolas,monospace;font-size:38px;
+  background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:6px 22px}
+.ct-vn{color:#fbbf24;font-weight:700}
+.ct-eq{color:var(--muted)}
+.ct-vv{position:relative;display:inline-block;min-width:150px;height:52px}
+.ct-vv>b{position:absolute;left:0;top:0;line-height:52px;color:var(--ink);white-space:pre}
+
+/* calculation steps */
+.ct-steps{display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-family:Consolas,monospace;font-size:34px;
+  direction:ltr;text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 26px}
+.ct-step{position:relative;white-space:pre;color:var(--ink)}
+.ct-step>span{position:relative}
+.ct-mark{position:absolute;left:-12px;right:-12px;top:-2px;bottom:-2px;border-radius:8px;background:rgba(45,212,191,.20);
+  box-shadow:0 0 0 3px var(--brand) inset}
+
+/* table */
+table.ct-tab{border-collapse:separate;border-spacing:0;font-size:30px;background:var(--card2);border:1px solid var(--line);
+  border-radius:14px;overflow:hidden}
+table.ct-tab th,table.ct-tab td{padding:8px 24px;text-align:center;border-bottom:1px solid var(--line)}
+table.ct-tab thead th{color:var(--muted);font-weight:600}
+table.ct-tab tbody tr:last-child>*{border-bottom:none}
+table.ct-tab td.ct-ltr{font-family:Consolas,monospace;direction:ltr;unicode-bidi:isolate}
